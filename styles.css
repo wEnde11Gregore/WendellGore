@@ -1,0 +1,32 @@
+body {
+	background-color: #6AC298;
+	font-family: "Abadi", Arial,  sans-serif;
+}
+
+h1 {
+	text-align: center;
+	color: #0B2D05;
+}
+
+h3 {
+	text-align: center;
+	color: #0B2D05;
+}
+
+div {
+	background-color: #498D7E;
+	display: flex;
+	width: 930px;
+	align-items: center;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 15px;
+}
+ button {
+	display: block;
+	margin: 20px auto;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: grey;
+	cursor: pointer;
+}
